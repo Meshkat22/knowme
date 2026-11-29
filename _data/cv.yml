@@ -8,6 +8,8 @@ cv:
     First-author paper at IEEE ICCET 2026 (Best Presenter Award) on EEG motor imagery decoding with
     a hybrid CNN–Transformer classifier and GAN-based augmentation. Recently completed an algorithm
     internship at NeuroRevix (Shanghai) on EEG+EMG decoding for post-stroke hand rehabilitation.
+    Also built and deployed Meshkat's Gaming World, a full-stack browser platform with accounts,
+    chat, groups, and server-validated leaderboards.
 
   sections:
     Education:
