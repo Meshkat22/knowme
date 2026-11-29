@@ -3,7 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >-
-  <strong>Brain–Computer Interfaces & Neural Signal Processing</strong> · M.Eng. Candidate, Fudan University
+  <strong>Brain–Computer Interfaces & Neural Signal Processing</strong> · M.Eng. Thesis Defended, Fudan University
 
 profile:
   align: right
@@ -26,11 +26,13 @@ latest_posts:
   enabled: false
 ---
 
-I am a graduate student at Fudan University working on brain–computer interfaces (BCI). My M.Eng. in Electronic Information finishes in December 2026, and most of my research so far has been about making sense of noisy EEG and EMG signals — figuring out what a person intends to do with their hand, and turning that into something a device can use.
+I work on brain–computer interfaces (BCI) at Fudan University. I have defended my M.Eng. thesis in Electronic Information, with degree conferral in December 2026. Most of my research is about making sense of noisy EEG and EMG signals — figuring out what a person intends to do with their hand, and turning that into something a device can use.
 
-These days I am at NeuroRevix in Shanghai as an algorithm intern. The team is building a hand rehabilitation system for post-stroke patients, and my part is the EEG+EMG decoding: collecting data, cleaning it up, training models, and checking how well they hold up in practice.
+I recently completed an algorithm internship at NeuroRevix in Shanghai, working on EEG+EMG decoding for a post-stroke hand rehabilitation system. My part was the decoding pipeline: collecting data, cleaning it up, training models, and checking how well they hold up in practice.
 
 My first paper, MINDGAN, came out of my work at Fudan. It pairs a GAN-based data augmentation step with a hybrid CNN–Transformer classifier. It was published at IEEE ICCET 2026 and also won the Best Presenter Award. The code is on [GitHub](https://github.com/Meshkat22/MINDGAN) if you want to look inside.
+
+Outside the lab, I built and deployed [Meshkat's Gaming World](https://meshkat22.github.io/games/), a full-stack browser platform with 14 games, accounts, chat, groups, and server-validated leaderboards.
 
 Things I keep coming back to:
 

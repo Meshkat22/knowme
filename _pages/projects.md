@@ -5,7 +5,7 @@ permalink: /projects/
 description: Research and engineering projects in brain-computer interfaces, robotics, and machine learning.
 nav: true
 nav_order: 3
-display_categories: [bci, robotics, hardware, ml]
+display_categories: [bci, software, robotics, hardware, ml]
 horizontal: false
 ---
 
@@ -15,7 +15,7 @@ horizontal: false
   <!-- Display categorized projects -->
   {% for category in page.display_categories %}
   <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category | replace: 'bci', 'Brain–Computer Interfaces' | replace: 'robotics', 'Robotics & Computer Vision' | replace: 'hardware', 'Hardware & Embedded Systems' | replace: 'ml', 'Machine Learning' }}</h2>
+    <h2 class="category">{{ category | replace: 'bci', 'Brain–Computer Interfaces' | replace: 'software', 'Software Systems' | replace: 'robotics', 'Robotics & Computer Vision' | replace: 'hardware', 'Hardware & Embedded Systems' | replace: 'ml', 'Machine Learning' }}</h2>
   </a>
   {% assign categorized_projects = site.projects | where: "category", category %}
   {% assign sorted_projects = categorized_projects | sort: "importance" %}

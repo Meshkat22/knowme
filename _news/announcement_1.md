@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Started as an algorithm intern at **NeuroRevix** (Shanghai) — working on EEG+EMG decoding for a post-stroke hand rehabilitation system.
+Joined **NeuroRevix** (Shanghai) as an algorithm intern (Aug–Oct 2026), working on EEG+EMG decoding for a post-stroke hand rehabilitation system.

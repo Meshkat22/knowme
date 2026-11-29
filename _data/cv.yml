@@ -4,10 +4,10 @@ cv:
   email: meshkat22@m.fudan.edu.cn
   location: Yangpu District, Shanghai, PR China
   summary: >
-    Graduate researcher in brain–computer interfaces at Fudan University. First-author paper
-    at IEEE ICCET 2026 (Best Presenter Award) on EEG motor imagery decoding with a hybrid
-    CNN–Transformer classifier and GAN-based augmentation. Currently interning at NeuroRevix
-    (Shanghai), building EEG+EMG decoding for a post-stroke hand rehabilitation system.
+    BCI and neural signal processing researcher with a defended M.Eng. thesis from Fudan University.
+    First-author paper at IEEE ICCET 2026 (Best Presenter Award) on EEG motor imagery decoding with
+    a hybrid CNN–Transformer classifier and GAN-based augmentation. Recently completed an algorithm
+    internship at NeuroRevix (Shanghai) on EEG+EMG decoding for post-stroke hand rehabilitation.
 
   sections:
     Education:
@@ -19,6 +19,7 @@ cv:
         start_date: 2022-09
         end_date: 2026-12
         highlights:
+          - Thesis defended; M.Eng. degree conferral in December 2026
           - Focus on Brain–Computer Interfaces and Deep Learning for Neural Signal Processing
 
       - institution: Nanjing University of Information Science and Technology (NUIST)
@@ -35,11 +36,11 @@ cv:
         position: Algorithm Intern — Stroke Rehabilitation BCI
         location: Shanghai, China
         start_date: 2026-08
-        end_date: Present
+        end_date: 2026-10
         highlights:
-          - Developing EEG+EMG hybrid decoding algorithms for a post-stroke hand rehabilitation BCI
-          - Building and benchmarking 4-class gesture classification on multimodal EEG+EMG
-          - Working across data acquisition, preprocessing, model training, and evaluation for clinical translation
+          - Developed EEG+EMG hybrid decoding algorithms for a post-stroke hand rehabilitation BCI
+          - Built and benchmarked 4-class gesture classification on multimodal EEG+EMG
+          - Worked across data acquisition, preprocessing, model training, and evaluation for clinical translation
 
       - company: Discovery Education
         position: STEM Coach
