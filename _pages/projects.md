@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research and engineering projects in brain-computer interfaces, robotics, and machine learning.
+description: Research and engineering projects in brain-computer interfaces, software systems, robotics, and machine learning.
 nav: true
 nav_order: 3
 display_categories: [bci, software, robotics, hardware, ml]

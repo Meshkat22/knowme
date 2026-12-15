@@ -4,12 +4,11 @@ cv:
   email: meshkat22@m.fudan.edu.cn
   location: Yangpu District, Shanghai, PR China
   summary: >
-    BCI and neural signal processing researcher with a defended M.Eng. thesis from Fudan University.
-    First-author paper at IEEE ICCET 2026 (Best Presenter Award) on EEG motor imagery decoding with
-    a hybrid CNN–Transformer classifier and GAN-based augmentation. Recently completed an algorithm
-    internship at NeuroRevix (Shanghai) on EEG+EMG decoding for post-stroke hand rehabilitation.
-    Also built and deployed Meshkat's Gaming World, a full-stack browser platform with accounts,
-    chat, groups, and server-validated leaderboards.
+    BCI and neural signal processing researcher with an M.Eng. from Fudan University. First-author paper
+    at IEEE ICCET 2026 (Best Presenter Award) on EEG motor imagery decoding with a hybrid CNN–Transformer
+    classifier and GAN-based augmentation. Recently completed an algorithm internship at NeuroRevix
+    (Shanghai) on EEG+EMG decoding for post-stroke hand rehabilitation. Also built CodeBreakers, a
+    browser-based Python and C++ curriculum, and Meshkat's Gaming World, a full-stack browser platform.
 
   sections:
     Education:
@@ -21,8 +20,7 @@ cv:
         start_date: 2022-09
         end_date: 2026-12
         highlights:
-          - Thesis defended; M.Eng. degree conferral in December 2026
-          - Focus on Brain–Computer Interfaces and Deep Learning for Neural Signal Processing
+          - Research in brain–computer interfaces and deep learning for neural signal processing
 
       - institution: Nanjing University of Information Science and Technology (NUIST)
         location: Nanjing, China
@@ -40,9 +38,11 @@ cv:
         start_date: 2026-08
         end_date: 2026-10
         highlights:
-          - Developed EEG+EMG hybrid decoding algorithms for a post-stroke hand rehabilitation BCI
-          - Built and benchmarked 4-class gesture classification on multimodal EEG+EMG
-          - Worked across data acquisition, preprocessing, model training, and evaluation for clinical translation
+          - Decoded 2-, 4-, and 7-class motor attempts from EEG+EMG in 12 post-stroke patients
+          - Benchmarked ~20 braindecode models; selected ShallowConv/FBCSP for online use
+          - Tested cDCGAN augmentation: ~2–8 pp gain in ~50 offline subject-specific runs
+          - Found within-hour cross-session drift, weak LOSO, and weight discarding
+          - Used cortico-muscular coherence to guide an EEG-switch / EMG-decoder design
 
       - company: Discovery Education
         position: STEM Coach
